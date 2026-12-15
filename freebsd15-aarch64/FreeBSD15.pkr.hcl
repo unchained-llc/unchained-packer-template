@@ -13,8 +13,8 @@ variable "version" {
 }
 
 source "parallels-iso" "freebsd15_aarch64" {
-  iso_url            = "https://download.freebsd.org/releases/arm64/aarch64/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-bootonly.iso"
-  iso_checksum       = "85192ab914601ba7fdac334868922e769f1d859523da925202a01e7f33edb4bb61003f9265581fcc374a7c18d8990367c65163cb84e52a5f0573d9c57ec68e05"
+  iso_url            = "https://download.freebsd.org/releases/arm64/aarch64/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-bootonly.iso"
+  iso_checksum       = "sha512:889a31eb26c3cbb1c2a8ce23c92e3a9c1c4a23c60a35109caf92d7a0099fb1f8997a38a688eeb33e675390e4f2e20b3cf06c37ee5633b6520d6150ef4218e872"
   ssh_username       = "vagrant"
   ssh_password       = "vagrant"
   ssh_timeout        = "10m"

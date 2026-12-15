@@ -1,9 +1,9 @@
-export DISTRIBUTIONS="base.txz kernel.txz"
-export BSDINSTALL_DISTDIR="/media"
+export COMPONENTS="base"
 export ZFSBOOT_DISKS="ada0"
 export nonInteractive="YES"
 
 #!/bin/sh
+
 cat > /etc/rc.conf << EORC
 clear_tmp_enable="YES"
 syslogd_flags="-ss"
@@ -27,10 +27,7 @@ EOL
 echo "vagrant" | pw useradd vagrant -h 0 -G wheel -m
 echo "vagrant" | pw usermod root -h 0
 
-
-env PAGER=/bin/cat /usr/sbin/freebsd-update --not-running-from-cron fetch install
-
-pkg install -y sudo curl
+ASSUME_ALWAYS_YES=yes pkg install -y sudo
 mkdir -p /usr/local/etc/sudoers.d
 cat <<EOS > /usr/local/etc/sudoers.d/vagrant
 Defaults:vagrant !requiretty

@@ -13,8 +13,8 @@ variable "version" {
 }
 
 source "parallels-iso" "almalinux10_aarch64" {
-  iso_url              = "http://ftp.iij.ad.jp/pub/linux/almalinux/10/isos/aarch64/AlmaLinux-10-latest-aarch64-boot.iso"
-  iso_checksum         = "sha256:20807d65338627a0afa3d5fbd3bee222115d66ce34ac1e4647b0af8fc6c4aa23"
+  iso_url              = "https://ftp.iij.ad.jp/pub/linux/almalinux/10.3/isos/aarch64/AlmaLinux-10.3-aarch64-boot.iso"
+  iso_checksum         = "sha256:3bf0f44bd2c9c75eb02a1795c7253c29926d189e13bc53d0f78673ab4929b1fd"
   ssh_username         = "vagrant"
   ssh_password         = "vagrant"
   ssh_timeout          = "10m"
